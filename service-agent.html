@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#F7F7F2" />
+  <title>Service Agent · Neighborly</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="welcome.css" />
+  <link rel="stylesheet" href="service-agent.css" />
+</head>
+<body class="agent-entry-page">
+  <main class="agent-entry-shell">
+    <header class="agent-entry-header"><a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 15.1 16 6l11 9.1v10.2a1.7 1.7 0 0 1-1.7 1.7h-6.1v-8h-6.4v8H6.7A1.7 1.7 0 0 1 5 25.3V15.1Z"/><path d="M3.5 15.1 16 4.7l12.5 10.4"/></svg></span><span>neighborly<span class="brand-dot">.</span></span></a><a href="index.html" class="agent-back">← Choose a different role</a></header>
+    <section class="agent-entry-grid"><div class="agent-entry-copy"><span class="welcome-eyebrow"><i></i> FOR LOCAL service providers</span><h1>Your work.<br /><em>Your area.</em></h1><p>Join Neighborly to receive home service requests, share clear quotes, and keep customers updated as work progresses.</p><div class="agent-points"><span>✓ See requests that match your services</span><span>✓ Send a quote before starting work</span><span>✓ Keep your service provider profile up to date</span></div><div class="demo-disclosure">Preview only. Applications, passwords and profiles are stored in this browser. Admin approval is required before new agents can sign in.</div></div>
+      <div class="agent-auth-card"><div class="agent-auth-tabs" role="tablist"><button class="active" type="button" data-auth-tab="login">Log in</button><button type="button" data-auth-tab="signup">Sign up</button></div>
+        <section data-auth-panel="login"><div class="auth-heading"><div class="agent-auth-icon">↗</div><h2>Welcome back.</h2><p>Log in to your Service Agent workspace.</p></div><form id="agent-login-form"><label for="agent-login-email">Email address</label><input id="agent-login-email" name="email" type="email" autocomplete="username" placeholder="you@example.com" required /><label for="agent-login-password">Password</label><input id="agent-login-password" name="password" type="password" autocomplete="current-password" placeholder="Your password" required /><div class="auth-message" id="agent-login-message" role="status"></div><button class="agent-submit" type="submit">Log in to your workspace <span>→</span></button></form><div class="agent-demo-login"><b>Demo Service Agent</b><span>Email: pro@neighborly.demo</span><span>Password: demo123</span><button type="button" data-fill-agent-demo>Fill demo login</button></div></section>
+        <section data-auth-panel="signup" hidden><div class="auth-heading"><div class="agent-auth-icon">＋</div><h2>Join Neighborly.</h2><p>Apply to offer services in your area.</p></div><form id="agent-signup-form"><label for="agent-name">Full name</label><input id="agent-name" name="name" autocomplete="name" placeholder="Your name" required /><label for="agent-signup-email">Email address</label><input id="agent-signup-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required /><label for="agent-phone">Phone number</label><input id="agent-phone" name="phone" type="tel" autocomplete="tel" placeholder="For account setup in the live service" required /><label for="agent-service">Services you provide</label><input id="agent-service" name="service" placeholder="Plumbing, cleaning, repairs…" required /><label for="agent-area">Service area</label><input id="agent-area" name="area" placeholder="areas or PIN codes" required /><label for="agent-signup-password">Create a password</label><input id="agent-signup-password" name="password" type="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters" required /><div class="auth-message" id="agent-signup-message" role="status"></div><button class="agent-submit" type="submit">Submit application <span>→</span></button></form><p class="signup-footnote">Your application will show as Pending review. This prototype does not send it to a real team.</p></section>
+      </div></section>
+    <footer class="agent-entry-footer"><span>© 2026 Neighborly preview</span><a href="admin.html">Admin sign in ↗</a></footer>
+  </main>
+  <script src="service-agent.js"></script>
+</body>
+</html>

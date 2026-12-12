@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5f6f2" />
+  <title>Service Agent Workspace · Neighborly</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body class="admin-body" data-portal-role="provider">
+  <div class="admin-shell hidden-until-login" id="admin-shell">
+    <aside class="admin-sidebar">
+      <a class="brand admin-brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 15.1 16 6l11 9.1v10.2a1.7 1.7 0 0 1-1.7 1.7h-6.1v-8h-6.4v8H6.7A1.7 1.7 0 0 1 5 25.3V15.1Z"/><path d="M3.5 15.1 16 4.7l12.5 10.4"/></svg></span><span>neighborly<span class="brand-dot">.</span></span></a>
+      <div class="admin-workspace"><span class="workspace-icon">N</span><span><b>Neighborly</b><small>Operations portal</small></span><span class="workspace-chevron">⌄</span></div>
+      <div class="admin-nav-label">WORKSPACE</div>
+      <nav class="admin-nav" aria-label="Admin navigation">
+        <button class="admin-nav-item active" data-view="dashboard" data-admin-only><span>▦</span> Overview</button>
+        <button class="admin-nav-item" data-view="requests" data-admin-only><span>☷</span> Service requests <i id="request-badge">0</i></button>
+        <button class="admin-nav-item" data-view="providers" data-admin-only><span>♙</span> Providers</button>
+        <button class="admin-nav-item" data-view="payments" data-admin-only><span>＄</span> Payments</button>
+        <button class="admin-nav-item" data-view="settings" data-admin-only><span>⚙</span> Settings</button>
+        <button class="admin-nav-item" data-view="jobs" data-provider-only><span>☷</span> My jobs</button>
+        <button class="admin-nav-item" data-view="profile" data-provider-only><span>♙</span> My profile</button>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="admin-help-box"><div class="help-spark">✳</div><b>Need a hand?</b><p>Get help managing your marketplace.</p><button data-help>Contact support <span>→</span></button></div>
+      <div class="admin-profile"><div class="profile-avatar" id="profile-initials">AD</div><div><b id="profile-name">Alex Morgan</b><small id="profile-role">Administrator</small></div><button aria-label="Sign out" data-logout>↪</button></div>
+    </aside>
+
+    <main class="admin-main">
+      <header class="admin-topbar"><div class="breadcrumb"><span>Workspace</span><b>/</b><strong id="breadcrumb-current">Overview</strong></div><div class="topbar-tools"><label class="admin-search"><span>⌕</span><input id="global-search" placeholder="Search requests, people..." /><kbd>⌘ K</kbd></label><button class="icon-button notification-button" aria-label="Notifications" data-notify>♧<i></i></button><span class="topbar-divider"></span><button class="admin-avatar" id="topbar-initials" data-account>AD</button><button class="logout-top" data-logout>Sign out</button></div></header>
+      <div class="admin-content" id="admin-content"></div>
+      <footer class="admin-footer"><span>© 2025 Neighborly</span><span>Marketplace operations <i>·</i> Demo data stored in this browser</span></footer>
+    </main>
+  </div>
+  <div class="admin-toast" id="admin-toast" role="status"></div>
+  <div class="admin-modal-layer" id="modal-layer"></div>
+  <script src="admin.js"></script>
+</body>
+</html>
+
+
+
